@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bảng giá Dịch vụ Premium</title>
+
+<style>
+/* RESET + FONT */
+*{ margin:0; padding:0; box-sizing:border-box; }
+body{ font-family:Arial, sans-serif; background:#f9f9f9; color:#222; }
+
+/* HEADER */
+header{
+  width:100%; background:white;
+  padding:18px 10px; text-align:center;
+  font-size:22px; font-weight:bold;
+  border-bottom:2px solid #ddd;
+  position:sticky; top:0; z-index:100;
+}
+
+/* WRAPPER */
+.wrapper{
+  padding:20px;
+  max-width:900px;
+  margin:auto;
+}
+
+/* SECTION TITLE */
+section h2{
+  font-size:20px;
+  margin-bottom:12px;
+  text-align:center;
+  font-weight:bold;
+  color:#333;
+}
+
+/* CARD GRID */
+.card-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:18px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  border-radius:12px;
+  border:1px solid #ddd;
+  padding:18px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+  transition:all .3s ease;
+}
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* CARD TITLE */
+.card-title{
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:10px;
+  color:#111;
+}
+
+/* PRICE */
+.price{
+  font-size:24px;
+  font-weight:bold;
+  margin:8px 0;
+  color:#007bff;
+}
+
+/* LIST FEATURES */
+.features{
+  list-style:none;
+  margin:10px 0;
+  padding-left:16px;
+}
+.features li{
+  margin:6px 0;
+  font-size:15px;
+  color:#444;
+}
+
+/* BUTTON */
+.btn-buy{
+  margin-top:14px;
+  display:block;
+  width:100%;
+  text-align:center;
+  padding:12px;
+  background:#007bff;
+  color:white;
+  text-decoration:none;
+  border-radius:8px;
+  font-size:16px;
+}
+.btn-buy:hover{
+  background:#005dc1;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:16px;
+  margin-top:30px;
+  font-size:14px;
+  color:#555;
+}
+
+</style>
+</head>
+<body>
+
+<header>🔥 BẢNG GIÁ DỊCH VỤ PREMIUM 🔥</header>
+
+<div class="wrapper">
+
+  <!-- NETFLIX -->
+  <section>
+    <h2>Netflix 4K HDR</h2>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">Chung – 1 tháng</div>
+        <div class="price">40.000đ</div>
+        <ul class="features">
+          <li>Xem chung (chờ 5–10 phút)</li>
+        </ul>
+        <a class="btn-buy" href="tel:0372858433">📞 MUA NGAY</a>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Riêng – 1 tháng</div>
+        <div class="price">60.000đ</div>
+        <ul class="features">
+          <li>Tài khoản riêng + PIN</li>
+        </ul>
+        <a class="btn-buy" href="tel:0372858433">📞 MUA NGAY</a>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Chung – 3 tháng</div>
+        <div class="price">110.000đ</div>
+        <ul class="features"></ul>
+        <a class="btn-buy" href="tel:0372858433">📞 MUA NGAY</a>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Riêng – 3 tháng</div>
+        <div class="price">170.000đ</div>
+        <ul class="features"></ul>
+        <a class="btn-buy" href="tel:0372858433">📞 MUA NGAY</a>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Riêng – 6 tháng</div>
+        <div class="price">345.000đ</div>
+        <ul class="features"></ul>
+        <a class="btn-buy" href="tel:0372858433">📞 MUA NGAY</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPOTIFY -->
+  <section style="margin-top:32px;">
+    <h2>Spotify Premium</h2>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">Gói 3 tháng</div>
+        <div class="price">70.000đ</div>
+        <ul class="features">
+          <li>Spotify Premium bản chuẩn</li>
+        </ul>
+        <a class="btn-buy" href="tel:0372858433">📞 MUA NGAY</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- YOUTUBE -->
+  <section style="margin-top:32px;">
+    <h2>YouTube Premium</h2>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">Cá nhân</div>
+        <div class="price">25.000đ</div>
+        <ul class="features">
+          <li>1 tài khoản xem riêng</li>
+        </ul>
+        <a class="btn-buy" href="tel:0372858433">📞 MUA NGAY</a>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Family</div>
+        <div class="price">55.000đ</div>
+        <ul class="features">
+          <li>Chia sẻ 4 người</li>
+        </ul>
+        <a class="btn-buy" href="tel:0372858433">📞 MUA NGAY</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCKET -->
+  <section style="margin-top:32px;">
+    <h2>Locket Gold</h2>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">Thông tin</div>
+        <div class="price">25.000đ</div>
+        <ul class="features">
+          <li>Quay video 5s</li>
+          <li>Đổi nền & biểu tượng app</li>
+          <li>Up ảnh từ Album</li>
+        </ul>
+        <a class="btn-buy" href="tel:0372858433">📞 MUA NGAY</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHATGPT -->
+  <section style="margin-top:32px;">
+    <h2>ChatGPT / Gemini Plus</h2>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">Báo giá</div>
+        <div class="price">Inbox / Zalo</div>
+        <ul class="features"></ul>
+        <a class="btn-buy" href="tel:0372858433">📞 LIÊN HỆ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUFF MXH -->
+  <section style="margin-top:32px;">
+    <h2>Buff Mạng Xã Hội Giá Rẻ</h2>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">Like – Tim – Follow</div>
+        <div class="price">Theo nhu cầu</div>
+        <ul class="features">
+          <li>Facebook – TikTok – Instagram</li>
+        </ul>
+        <a class="btn-buy" href="tel:0372858433">📞 MUA NGAY</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  📞 **0372 858 433 (Cường)** • 📞 **0363 239 464 (Tâm)**  
+  👥 Nhóm Zalo: <a href="https://zalo.me/g/cfittw900" target="_blank">👉 Tham gia tại đây</a>
+</footer>
+
+</body>
+</html>
